@@ -275,7 +275,7 @@ Objects:
     Behaviours:
       - Id: 1
         Language: Lua
-        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Source: Assets/Scripts/Lua/StarterCubesController.lua
         Class: ""
         Enabled: true
         Fields: "{}"
@@ -326,7 +326,7 @@ Objects:
     Behaviours:
       - Id: 1
         Language: Lua
-        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Source: Assets/Scripts/Lua/StarterCubesController.lua
         Class: ""
         Enabled: true
         Fields: "{}"
@@ -377,7 +377,7 @@ Objects:
     Behaviours:
       - Id: 1
         Language: Lua
-        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Source: Assets/Scripts/Lua/StarterCubesController.lua
         Class: ""
         Enabled: true
         Fields: "{}"
@@ -428,7 +428,7 @@ Objects:
     Behaviours:
       - Id: 1
         Language: Lua
-        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Source: Assets/Scripts/Lua/StarterCubesController.lua
         Class: ""
         Enabled: true
         Fields: "{}"
@@ -474,7 +474,7 @@ Objects:
     Behaviours:
       - Id: 1
         Language: CSharp
-        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/CSharp/Mikoto.Scripts.csproj
+        Source: Assets/Scripts/CSharp/Mikoto.Scripts.csproj
         Class: ThirdPersonPlayer
         Enabled: true
         Fields: "{}"
@@ -769,6 +769,30 @@ Objects:
       OcclusionEnabled: true
       OcclusionDistance: 50
       OcclusionSamplesPerFrame: 2
+    Children:
+      []
+  - Type: 7
+    ID: 127875440
+    TagComponent:
+      Name: Canvas
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [1.1297551393508911, 1.7420473098754883, 0]
+      Rotation: [-0, 0, 0]
+      Scale: [1, 1, 1]
+      Uniform Scale: false
+      Local Transform: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [1.1297551, 1.7420473, 0, 1]]
+    CanvasComponent:
+      Version: 2
+      Overlay: true
+      ReferenceSize:
+        - 1920
+        - 1080
+      WorldScale: 0.001
+      SortOrder: 0
+      Elements:
+        []
     Children:
       []
 Materials:
