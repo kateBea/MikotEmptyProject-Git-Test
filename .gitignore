@@ -1,0 +1,10 @@
+# Rebuilt by Mikoto
+.cache/
+Assets/Scripts/**/bin/
+Assets/Scripts/**/obj/
+# This computer's
+.mikoto/Trash/
+.mikoto/Play/
+.mikoto/Recordings/
+.mikoto/Chats/
+.mikoto/Mcp.toml

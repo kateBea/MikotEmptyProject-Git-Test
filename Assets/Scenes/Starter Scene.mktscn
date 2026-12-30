@@ -1,0 +1,786 @@
+Version: 5
+Scene: Starter Scene
+Atmosphere:
+  PlanetRadius: 6360
+  AtmosphereHeight: 100
+  WorldUnitsPerKilometer: 1000
+  GroundHeight: 0
+  RayleighScale: 1
+  MieScale: 1
+  OzoneScale: 1
+  MieAnisotropy: 0.8
+  GroundAlbedo: 0.1
+  SunElevation: 26
+  SunAzimuth: 135
+  SunAngularRadius: 0.266
+  AerialDistance: 80
+  SunIlluminanceLux: 100000
+  UseDirectionalLight: true
+  SunActor: 0
+  AerialPerspective: true
+ToneMapping: 5
+WorldPartition:
+  Enabled: false
+  CellSize: 256
+  LoadRadius: 384
+  UnloadRadius: 512
+  CellsPerFrame: 2
+  FarCards: true
+  FarRadius: 2000
+Physics:
+  Dimension: 3D
+  Backend: Automatic
+  Required: 0
+  Preferred: 2064380
+  Gravity: 0
+  MostDebris: 512
+Objects:
+  - Type: 5
+    ID: 2330861252
+    TagComponent:
+      Name: Checkerboard ground (Static)
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-16, -0.8999999761581421, -13.999999046325684]
+      Rotation: [-0, 0, 0]
+      Scale: [3.356778, 0.10489928, 2.9371805]
+      Uniform Scale: false
+      Local Transform: [[3.356778, 0, 0, 0], [0, 0.10489928, 0, 0], [0, 0, 2.9371805, 0], [-16, -0.9, -13.999999, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 0
+    RigidBodyComponent:
+      BodyType: 0
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: false
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 3619106949
+    TagComponent:
+      Name: Back wall / controls
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-16, 0.10000002384185791, -14]
+      Rotation: [-0, 0, 0]
+      Scale: [3.356778, 0.31469783, 0.062939584]
+      Uniform Scale: false
+      Local Transform: [[3.356778, 0, 0, 0], [0, 0.31469783, 0, 0], [0, 0, 0.062939584, 0], [-16, 0.100000024, -14, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 1
+    RigidBodyComponent:
+      BodyType: 0
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: false
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 2540204139
+    TagComponent:
+      Name: Left wall
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-16, 0.10000002384185791, -13.999999046325684]
+      Rotation: [-0, 0, 0]
+      Scale: [0.062939584, 0.31469783, 2.9371805]
+      Uniform Scale: false
+      Local Transform: [[0.062939584, 0, 0, 0], [0, 0.31469783, 0, 0], [0, 0, 2.9371805, 0], [-16, 0.100000024, -13.999999, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 2
+    RigidBodyComponent:
+      BodyType: 0
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: false
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 2827027170
+    TagComponent:
+      Name: Right wall
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [15.399999618530273, 0.10000002384185791, -13.999999046325684]
+      Rotation: [-0, 0, 0]
+      Scale: [0.062939584, 0.31469783, 2.9371805]
+      Uniform Scale: false
+      Local Transform: [[0.062939584, 0, 0, 0], [0, 0.31469783, 0, 0], [0, 0, 2.9371805, 0], [15.4, 0.100000024, -13.999999, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 3
+    RigidBodyComponent:
+      BodyType: 0
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: false
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 1487536672
+    TagComponent:
+      Name: Front low wall
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-16, 0.10000002384185791, 13.399999618530273]
+      Rotation: [-0, 0, 0]
+      Scale: [3.356778, 0.09440935, 0.062939584]
+      Uniform Scale: false
+      Local Transform: [[3.356778, 0, 0, 0], [0, 0.09440935, 0, 0], [0, 0, 0.062939584, 0], [-16, 0.100000024, 13.4, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 4
+    RigidBodyComponent:
+      BodyType: 0
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: false
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 636501838
+    TagComponent:
+      Name: Blue cube (IJKL / U / R)
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-5.800000190734863, 2.299999952316284, -1.7999999523162842]
+      Rotation: [-0, 0, 0]
+      Scale: [0.1678389, 0.16783884, 0.1678389]
+      Uniform Scale: false
+      Local Transform: [[0.1678389, 0, 0, 0], [0, 0.16783884, 0, 0], [0, 0, 0.1678389, 0], [-5.8, 2.3, -1.8, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 5
+    Behaviours:
+      - Id: 1
+        Language: Lua
+        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Class: ""
+        Enabled: true
+        Fields: "{}"
+    RigidBodyComponent:
+      BodyType: 2
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: true
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 2401386659
+    TagComponent:
+      Name: Amber falling cube
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [-2.799999952316284, 4.299999713897705, -1.7999999523162842]
+      Rotation: [-0, 0, 0]
+      Scale: [0.1678389, 0.16783884, 0.1678389]
+      Uniform Scale: false
+      Local Transform: [[0.1678389, 0, 0, 0], [0, 0.16783884, 0, 0], [0, 0, 0.1678389, 0], [-2.8, 4.2999997, -1.8, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 6
+    Behaviours:
+      - Id: 1
+        Language: Lua
+        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Class: ""
+        Enabled: true
+        Fields: "{}"
+    RigidBodyComponent:
+      BodyType: 2
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: true
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 81787552
+    TagComponent:
+      Name: Green falling cube
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [0.19999998807907104, 6.299999713897705, -1.7999999523162842]
+      Rotation: [-0, 0, 0]
+      Scale: [0.1678389, 0.16783884, 0.1678389]
+      Uniform Scale: false
+      Local Transform: [[0.1678389, 0, 0, 0], [0, 0.16783884, 0, 0], [0, 0, 0.1678389, 0], [0.19999999, 6.2999997, -1.8, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 7
+    Behaviours:
+      - Id: 1
+        Language: Lua
+        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Class: ""
+        Enabled: true
+        Fields: "{}"
+    RigidBodyComponent:
+      BodyType: 2
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: true
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 5
+    ID: 751188900
+    TagComponent:
+      Name: Red falling cube
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [3.200000047683716, 8.300000190734863, -1.7999999523162842]
+      Rotation: [-0, 0, 0]
+      Scale: [0.1678389, 0.16783884, 0.1678389]
+      Uniform Scale: false
+      Local Transform: [[0.1678389, 0, 0, 0], [0, 0.16783884, 0, 0], [0, 0, 0.1678389, 0], [3.2, 8.3, -1.8, 1]]
+    MeshComponent:
+      MeshIndex: 0
+      ModelPath: engine:/Shapes/cube/scene.gltf
+    MaterialComponent:
+      Reference: 8
+    Behaviours:
+      - Id: 1
+        Language: Lua
+        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/Lua/StarterCubesController.lua
+        Class: ""
+        Enabled: true
+        Fields: "{}"
+    RigidBodyComponent:
+      BodyType: 2
+      Mass: 1
+      Friction: 0.65
+      Restitution: 0.1
+      UseGravity: true
+      FreezeRotation: false
+      LinearVelocity:
+        - 0
+        - 0
+        - 0
+      AngularVelocity:
+        - 0
+        - 0
+        - 0
+    BoxColliderComponent:
+      Offset:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+      Trigger: false
+      HalfExtents:
+        - 4.7664757
+        - 4.766477
+        - 4.7664757
+    Children:
+      []
+  - Type: 0
+    ID: 1157871223
+    TagComponent:
+      Name: Player
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [0, 0.15000000596046448, 6]
+      Rotation: [0, 180, 0]
+      Scale: [1, 1, 1]
+      Uniform Scale: false
+      Local Transform: [[-1, 0, 8.742278e-08, 0], [0, 1, 0, 0], [-8.742278e-08, 0, -1, 0], [0, 0.15, 6, 1]]
+    Behaviours:
+      - Id: 1
+        Language: CSharp
+        Source: F:/MikotoProjects/MikotoGitDemo/Assets/Scripts/CSharp/Mikoto.Scripts.csproj
+        Class: ThirdPersonPlayer
+        Enabled: true
+        Fields: "{}"
+    CharacterControllerComponent:
+      ControllerType: 0
+      Radius: 0.26
+      HalfHeight: 0.62
+      MaxSlopeAngle: 0.85
+      MaxStepHeight: 0.3
+      MaxStrength: 120
+      GravityFactor: 1
+      StickToFloor: true
+      Enabled: true
+    Children:
+      - Type: 5
+        ID: 3510460444
+        TagComponent:
+          Name: Player visual
+          Visibility: true
+          Static: false
+        TransformComponent:
+          Position: [0, 0, 0]
+          Rotation: [0, 0, 0]
+          Scale: [1, 1, 1]
+          Uniform Scale: false
+          Local Transform: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        AnimatorComponent:
+          ID: 1
+          ModelPath: ../Models/Character/PlayerXbot.gltf
+          Clip: Idle
+          Playing: true
+          Blend: 0.2
+          RootMotion: true
+        Children:
+          - Type: 5
+            ID: 3875067275
+            TagComponent:
+              Name: Beta_Joints_Beta_Joints_MAT_0
+              Visibility: true
+              Static: false
+            TransformComponent:
+              Position: [-2.665541387614212e-08, 0.0032145592849701643, -0.016524171456694603]
+              Rotation: [1.2722219e-14, 0, 0]
+              Scale: [0.009948707, 0.009948707, 0.009948707]
+              Uniform Scale: false
+              Local Transform: [[0.009948707, 0, 0, 0], [0, 0.009948707, 2.2090568e-18, 0], [0, -2.2090568e-18, 0.009948707, 0], [-2.6655414e-08, 0.0032145593, -0.016524171, 1]]
+            MeshComponent:
+              MeshIndex: 0
+              ModelPath: ../Models/Character/PlayerXbot.gltf
+            MaterialComponent:
+              Reference: 9
+            SkinnedMeshRenderer:
+              AnimatorID: 1
+            Children:
+              []
+          - Type: 5
+            ID: 2850163953
+            TagComponent:
+              Name: Beta_Surface_asdf1:Beta_HighLimbsGeoSG2_0
+              Visibility: true
+              Static: false
+            TransformComponent:
+              Position: [-2.665541387614212e-08, 0.0032145592849701643, -0.016524171456694603]
+              Rotation: [1.2722219e-14, 0, 0]
+              Scale: [0.009948707, 0.009948707, 0.009948707]
+              Uniform Scale: false
+              Local Transform: [[0.009948707, 0, 0, 0], [0, 0.009948707, 2.2090568e-18, 0], [0, -2.2090568e-18, 0.009948707, 0], [-2.6655414e-08, 0.0032145593, -0.016524171, 1]]
+            MeshComponent:
+              MeshIndex: 1
+              ModelPath: ../Models/Character/PlayerXbot.gltf
+            MaterialComponent:
+              Reference: 10
+            SkinnedMeshRenderer:
+              AnimatorID: 1
+            Children:
+              []
+  - Type: 0
+    ID: 578575009
+    TagComponent:
+      Name: Wall instructions
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [0, 2.700000047683716, -13.34000015258789]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+      Uniform Scale: false
+      Local Transform: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 2.7, -13.34, 1]]
+    TextComponent:
+      Contents: "WASD: character | Shift: run | Space: jump\nIJKL: move all cubes | U: toss cubes\nRMB: orbit | Wheel: zoom | F: foot IK\nR: reset character and cubes"
+      Color: [1, 0.95, 0.82, 1]
+      OutlineWidth: 0.025
+      OutlineColor: [0, 0, 0, 1]
+      ShadowColor: [0, 0, 0, 0]
+      ShadowOffset: [0.04, 0.04]
+      ShadowBlur: 0.05
+      GlowColor: [1, 1, 1, 0]
+      GlowRadius: 0.2
+      CastShadows: false
+      Depth: 0
+      Bevel: 0
+      BackgroundColor: [0, 0, 0, 0]
+      BackgroundPadding: 10
+      IsWorldText: true
+      Size: 0.44
+      Spacing: 0
+      WorldSize: 0.44
+      ScreenSize: 32
+      WorldSpacing: 0
+      ScreenSpacing: 0
+      ScreenPosition: [24, 24, 0]
+      ScreenScale: [1, 1, 1]
+      ScreenRotation: 0
+      LineSpacing: 1.3
+      Alignment: 1
+      FontPath: engine:/Fonts/Inter/static/Inter-Regular.ttf
+    Children:
+      []
+  - Type: 0
+    ID: 799531202
+    TagComponent:
+      Name: Orbit camera
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [10, 8.000000953674316, 14.000001907348633]
+      Rotation: [-22.139774, 35.537678, 1.7075473e-06]
+      Scale: [1, 0.99999994, 1]
+      Uniform Scale: false
+      Local Transform: [[0.81373346, -0, -0.5812382, -0], [-0.21904968, 0.9262672, -0.30666956, 0], [0.5383819, 0.37686735, 0.75373465, -0], [10, 8.000001, 14.000002, 1]]
+    CameraComponent:
+      Projection: 1
+      Fov: 45
+      Near: 0.1
+      Far: 60000
+      OrthographicHeight: 20
+      Main: true
+      FixedAspect: false
+      Viewport: [1920, 1080, 0]
+      ClearFlags: 2
+      ClearColor: [0.16, 0.19, 0.24, 1]
+      SkyboxBlur: 0.3
+      DepthOfField:
+        Enabled: false
+        Aperture: 2.8
+        FocalLength: 50
+        FocusDistance: 10
+        MaxBlurPercent: 2.5
+        MaxAperture: 1.4
+        SensorWidth: 36
+        UsePhysicalLens: false
+        BladeCount: 7
+        BladeCurvature: 0.8
+        BladeRotation: 0
+        Focus:
+          Mode: 0
+          Actor: 0
+          Joint: ""
+          Offset: [0, 0, 0]
+          ScreenPoint: [0.5, 0.5]
+          ScreenRadius: 0.02
+          Smoothing: 0.25
+          Delay: 0
+      Vignette:
+        Enabled: false
+        Shape: 0
+        Center: [0.5, 0.5]
+        HalfSize: [1.1, 1.1]
+        Feather: 0.25
+        Strength: 0.4
+        Color: [0, 0, 0]
+        AspectCorrect: true
+      FilmGrain:
+        Amount: 0.01
+        Radius: 0.35
+        RadiusVariation: 0.1
+        FilterSigma: 0.6
+        Chromaticity: 0
+        FrameRate: 24
+        Samples: 8
+        Seed: 1
+      Exposure:
+        Mode: 0
+        Compensation: 0
+        ManualEv: 15
+        ShutterSeconds: 0.008
+        Iso: 100
+        MinimumEv: -2
+        MaximumEv: 16
+        SpeedUp: 3
+        SpeedDown: 1
+        NightAndDay:
+          - -3
+          - -1.8
+          - -0.8
+          - -0.2
+          - 0
+          - 0.4
+        LowPercentile: 0.4
+        HighPercentile: 0.95
+        PerceivedLightness: 0
+        CenterWeighted: false
+        LocalShadows: 0
+        LocalHighlights: 0
+        Scope: 1
+        VolumeEntityID: 0
+    Children:
+      []
+  - Type: 0
+    ID: 1716903151
+    TagComponent:
+      Name: Sun
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+      Uniform Scale: false
+      Local Transform: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+    LightComponent:
+      Type: 0
+      Directional:
+        Color:
+          - 1
+          - 0.95
+          - 0.85
+        Illuminance: 50000
+        CastShadows: true
+        AngularRadius: 0.266
+        Direction:
+          - -0.64983755
+          - -0.43989003
+          - -0.61984503
+      Point:
+        Color:
+          - 1
+          - 1
+          - 1
+        LuminousPower: 800
+        CastShadows: false
+        SourceRadius: 0.1
+        Radius: 10
+      Spot:
+        Color:
+          - 1
+          - 1
+          - 1
+        LuminousPower: 800
+        CastShadows: false
+        Radius: 10
+        Direction:
+          - 0
+          - -1
+          - 0
+        InnerConeAngle: 29
+        OuterConeAngle: 30
+      Area:
+        Color:
+          - 1
+          - 1
+          - 1
+        Luminance: 10000
+        CastShadows: false
+        Radius: 0.5
+        Range: 10
+        Shape: 0
+        Size:
+          - 1
+          - 1
+        TwoSided: false
+        UseMaterialEmission: true
+        EmissionSource: 0
+    Children:
+      []
+  - Type: 0
+    ID: 2920650633
+    TagComponent:
+      Name: Sky light - atmosphere IBL
+      Visibility: true
+      Static: false
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+      Uniform Scale: false
+      Local Transform: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+    SkyLightComponent:
+      Enabled: true
+      Source: 0
+      Intensity: 1
+      OcclusionEnabled: true
+      OcclusionDistance: 50
+      OcclusionSamplesPerFrame: 2
+    Children:
+      []
+Materials:
+  - MaterialPath: ../Materials/4283991107.mktmtl
+  - MaterialPath: ../Materials/584369755.mktmtl
+  - MaterialPath: ../Materials/3285760371.mktmtl
+  - MaterialPath: ../Materials/1879106555.mktmtl
+  - MaterialPath: ../Materials/3027336275.mktmtl
+  - MaterialPath: ../Materials/47298275.mktmtl
+  - MaterialPath: ../Materials/1194402892.mktmtl
+  - MaterialPath: ../Materials/29194624.mktmtl
+  - MaterialPath: ../Materials/3520361667.mktmtl
+  - MaterialPath: ../Materials/1100508182.mktmtl
+  - MaterialPath: ../Materials/1955978448.mktmtl
+RelativeAssetPaths: true

@@ -1,0 +1,279 @@
+Version: 1
+Project: MikotoGitDemo
+Assets: Assets
+Scene: Assets/Scenes/Starter Scene.mktscn
+CompressTextures: true
+PhysicsStepRate: 60
+InputActions:
+  - Name: Horizontal
+    Bindings:
+      - {Kind: Key, Control: 65, Scale: -1}
+      - {Kind: Key, Control: 68, Scale: 1}
+      - {Kind: Key, Control: 263, Scale: -1}
+      - {Kind: Key, Control: 262, Scale: 1}
+      - {Kind: GamepadAxis, Control: 0, Scale: 1}
+  - Name: Vertical
+    Bindings:
+      - {Kind: Key, Control: 83, Scale: -1}
+      - {Kind: Key, Control: 87, Scale: 1}
+      - {Kind: Key, Control: 264, Scale: -1}
+      - {Kind: Key, Control: 265, Scale: 1}
+      - {Kind: GamepadAxis, Control: 1, Scale: -1}
+  - Name: LookX
+    Bindings:
+      - {Kind: GamepadAxis, Control: 2, Scale: 1}
+  - Name: LookY
+    Bindings:
+      - {Kind: GamepadAxis, Control: 3, Scale: -1}
+  - Name: Jump
+    Bindings:
+      - {Kind: Key, Control: 32, Scale: 1}
+      - {Kind: GamepadButton, Control: 0, Scale: 1}
+  - Name: Fire
+    Bindings:
+      - {Kind: MouseButton, Control: 0, Scale: 1}
+      - {Kind: GamepadAxis, Control: 5, Scale: 1}
+  - Name: Submit
+    Bindings:
+      - {Kind: Key, Control: 257, Scale: 1}
+      - {Kind: Key, Control: 335, Scale: 1}
+      - {Kind: GamepadButton, Control: 0, Scale: 1}
+  - Name: Cancel
+    Bindings:
+      - {Kind: Key, Control: 256, Scale: 1}
+      - {Kind: GamepadButton, Control: 1, Scale: 1}
+  - Name: Pause
+    Bindings:
+      - {Kind: Key, Control: 256, Scale: 1}
+      - {Kind: GamepadButton, Control: 6, Scale: 1}
+ExecutionOrder:
+  []
+TagsAndLayers:
+  Tags:
+    - Player
+    - MainCamera
+    - Respawn
+    - Finish
+    - GameController
+  Layers:
+    {}
+GameClasses:
+  GameInstance:
+    Language: ""
+    Source: ""
+    Class: ""
+  GameMode:
+    Language: ""
+    Source: ""
+    Class: ""
+  GameState:
+    Language: ""
+    Source: ""
+    Class: ""
+EditorCamera:
+  NavigationMode: Fly
+  OrbitDistance: 18.574175
+  Position: [10, 8, 14]
+  Direction: [-0.53838193, -0.37686735, -0.7537347]
+  Projection: Perspective
+  FieldOfView: 45
+  OrthographicHeight: 20
+  NearPlane: 0.1
+  FarPlane: 60000
+  MovementSpeed: 2
+  RotationSpeed: 2
+  SmoothTime: 0.13
+  AllowPitch: true
+  AllowYaw: true
+  FilmGrain:
+    Amount: 0.01
+    Radius: 0.35
+    RadiusVariation: 0.1
+    FilterSigma: 0.6
+    Chromaticity: 0
+    FrameRate: 24
+    Samples: 8
+    Seed: 1
+Renderer:
+  Version: 1
+  Resolution: 1
+  ShadingPath: 1
+  AntiAliasing: 2
+  TemporalQuality: 1
+  TemporalSharpness: 0.5
+  MotionBlur: false
+  MotionBlurShutter: 180
+  GlintsSoftened: false
+  SharedLight: false
+  Outlines: true
+  Samples: 4
+  ShadowQuality: 1
+  ShadowMethod: 0
+  ShadowDistance: 120
+  ContactShadows: true
+  ContactShadowLength: 0.2
+  LodError: 1
+  VirtualGeometry: true
+  PlantClusters: false
+  ComputeClusters: false
+  ClusterMemoryShare: 0.4
+  CascadedShadows: true
+  PathTracing: false
+  RayTracedShadows: false
+  RayTracedReflections: false
+  IndirectLighting: 0
+  IndirectQuality: 1
+  RayTracedAmbientOcclusion: false
+  AoCosineSampling: true
+  AoSamplesPerFrame: 2
+  AoMaxDistance: 0
+  ShadowSamplesPerFrame: 1
+  SampledLamps: false
+  ReflectionMaxBounces: 4
+  RayGiSamplesPerFrame: 1
+  RayGiMaxBounces: 2
+  PathSamplesPerFrame: 1
+  PathSampleBudget: 0
+  PathDensity: 0
+  PathMaxBounces: 5
+  PathMaxSamples: 4096
+  SpectralRendering: false
+  ShaderSpecialization: true
+  RayQueryCompute: false
+  RayClusters: false
+  RayPartitions: false
+  RayHairTubes: false
+  FireflyClamp: 0
+  FireflyClampNits: 100000
+  Caustics: true
+  AdaptiveSampling: false
+  AdaptiveSamplingThreshold: 0.02
+  ShadowCatcher: false
+  ShadowCatcherHeight: 0
+  RestirDI: false
+  RestirIndirect: 0
+  RadianceCache: false
+  PathGuiding: false
+  DisplayEncoding: 0
+  PaperWhite: 203
+  PeakBrightness: 1000
+  Denoiser:
+    Enabled: false
+    Type: 0
+    Backend: 3
+    OidnQuality: 2
+    DlssInputResolution: 0
+    DlssPreset: 0
+    ClearSurfaces: true
+    HandOffSamples: 64
+    HistoryFrames: 30
+    FastHistoryFrames: 6
+    AtrousIterations: 5
+    DisocclusionThreshold: 0.01
+    AdaptiveSampling: true
+    ResponsiveHistory: true
+    AntiFirefly: true
+  ScreenSpaceReflections:
+    Enabled: false
+    HalfResolution: true
+    MaxSteps: 96
+    SpatialSamples: 8
+    MaxDistance: 80
+    Thickness: 0.15
+    MaxRoughness: 0.85
+    HistoryWeight: 0.9
+    SamplingBias: 0.3
+    Intensity: 1
+  Transparency:
+    Method: 0
+    CellSize: 8
+    Slices: 128
+    MaxDistance: 200
+    Colored: false
+  InfiniteGrid:
+    CellSize: 1
+    Opacity: 1
+    LineWidth: 1
+    AxisWidth: 1.5
+    ShowXAxis: true
+    ShowYAxis: false
+    ShowZAxis: true
+  Clouds:
+    Enabled: true
+    TraceResolution: 1
+    LayerDistance: 350
+    CastSurfaceShadows: true
+    FieldResolution: 128
+    MaxSteps: 192
+    SunSteps: 16
+    StepLength: 8
+    MaxDistance: 60000
+    DetailStrength: 1
+    DistanceFieldEnabled: true
+    EdgeDarkening: 0.4
+    InnerGlow: 0.5
+    EdgeSharpness: 0.3
+    BaseFlatness: 0.5
+    BaseDarkness: 0.3
+    DetailMipBias: 0
+    AnimatedJitterDistance: 250
+    MultipleScattering: 0.5
+    AmbientIntensity: 0.25
+    HistoryWeight: 0.9
+    DebugView: 0
+    PhaseModel: 1
+    AmbientModel: 1
+    AerialModel: 1
+    JitterModel: 2
+    NearDetailFootprint: 0.09
+    SplitDistance: 0
+    ShadowMapResolution: 512
+    ShadowMapRange: 2000
+  AmbientOcclusion:
+    Method: 1
+    SSAO:
+      Intensity: 1
+      Samples: 32
+      Radius: 0.5
+      Bias: 0.025
+      BlurRadius: 2
+      BlurDepthSigma: 0.1
+    CORTAO:
+      Intensity: 1
+      MaxScreenRadius: 0.2
+      MipBias: -4
+      MaxSlopeCompensation: 4
+      BackfaceThreshold: 0.5
+      BackfaceBoost: 0
+      FilterDepthSensitivity: 512
+      FilterNormalSensitivity: 16
+    GTAO:
+      Slices: 3
+      StepsPerSlice: 3
+      DenoisePasses: 1
+      Radius: 0.5
+      Intensity: 1
+      RadiusMultiplier: 1.457
+      FalloffRange: 0.615
+      SampleDistributionPower: 2
+      ThinOccluderCompensation: 0
+      FinalValuePower: 2.2
+      DepthMipOffset: 3.3
+      DenoiseStrength: 1
+  FogQuality: 1
+  DepthOfFieldQuality: 3
+  BloomEnabled: true
+  BloomMethod: 0
+  BloomSpread: 0.04
+  BloomStopsOverWhite: 0
+  BloomIntensity: 0.25
+  BloomScatter: 0.85
+  BloomRadius: 1
+  ChromaticAberrationEnabled: false
+  ChromaticAberrationIntensity: 0.5
+  ChromaticAberrationStartOffset: 0
+  VisualizeCascades: false
+  SelectionOutlineWidth: 3
+  SelectionOutlineFade: 0
+  SelectionOutlineColor: [1, 0.55, 0.08, 1]
+  VisualizeFrustum: false
